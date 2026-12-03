@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #FFF6EE;
+  --pink-pastel: #FFD1DC;
+  --cocoa: #3D2B2E;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--cocoa);
+  background-image: radial-gradient(#F497B6 0.75px, transparent 0.75px),
+    radial-gradient(#F497B6 0.75px, #FFF6EE 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  overflow-x: hidden;
+}
+
+.vintage-card {
+  background-color: #FFFDFB;
+  border: 3px solid #3D2B2E;
+  box-shadow: 6px 6px 0px #3D2B2E;
+}
+
+.vintage-btn {
+  border: 2.5px solid #3D2B2E;
+  box-shadow: 4px 4px 0px #3D2B2E;
+  transition: all 0.12s ease;
+}
+
+.vintage-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #3D2B2E;
+}
+
+.vintage-btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #3D2B2E;
+}
+
+.vintage-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mirror-video {
+  transform: scaleX(-1);
+}
